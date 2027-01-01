@@ -1,0 +1,24 @@
+{
+  "spec": "2.0",
+  "mod_id": "ExpieSpaceProgram2",
+  "author": "bielbimilla, Regiel",
+  "name": "Expie Space Program 2",
+  "description": "Gives every Kerbal the head of Experiment (Expie) from Casualties: Unknown. Looks only: names, traits and saves are untouched.",
+  "source": "",
+  "version": "0.2.0",
+  "version_check": "",
+  "main_assembly": "ExpieSpaceProgram2.dll",
+  "dependencies": [
+    {
+      "id": "SpaceWarp2",
+      "version": {
+        "min": "2.0.0",
+        "max": "*"
+      }
+    }
+  ],
+  "ksp2_version": {
+    "min": "0.2.9",
+    "max": "*"
+  }
+}
